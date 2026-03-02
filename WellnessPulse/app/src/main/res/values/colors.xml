@@ -1,0 +1,45 @@
+<resources>
+    <!-- Vibrant Primary Colors -->
+    <color name="primary_color">#6366F1</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="primary_dark">#4338CA</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_color">#EC4899</color>
+    <color name="secondary_light">#FBCFE8</color>
+    <color name="secondary_dark">#BE185D</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="light_background">#F8FAFC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="settings_card_background">#F1F5F9</color>
+    <color name="dashboard_card_background">#FFFFFF</color>
+    <color name="habits_card_background">#FFFFFF</color>
+    <color name="mood_card_background">#FFFFFF</color>
+    <color name="hydration_card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#10B981</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="error_color">#EF4444</color>
+    <color name="info_blue">#3B82F6</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_angry">#EF4444</color>
+    <color name="mood_sad">#3B82F6</color>
+    <color name="mood_neutral">#F59E0B</color>
+    <color name="mood_happy">#10B981</color>
+    <color name="mood_excited">#8B5CF6</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_selected">#6366F1</color>
+    <color name="bottom_nav_unselected">#94A3B8</color>
+</resources>

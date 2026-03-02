@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WellnessPulse</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="habits">Habits</string>
+    <string name="mood_journal">Mood</string>
+    <string name="settings">Settings</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="log_mood">Log Mood</string>
+    <string name="welcome_back">Welcome back! 👋</string>
+    <string name="daily_quote">\"Take care of your body. It\'s the only place you have to live.\"</string>
+    <string name="todays_progress">Today\'s Progress</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="mood_trends">Mood Trends</string>
+</resources>
